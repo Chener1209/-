@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AccountManagement/AccountManagement.vcxproj" Id="ba764f0c-4d28-44f6-a085-dc773edfaae2" />
+</Solution>
